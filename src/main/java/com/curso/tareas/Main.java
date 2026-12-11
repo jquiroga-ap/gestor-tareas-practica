@@ -11,6 +11,8 @@ public class Main {
     private static final Scanner scanner = new Scanner(System.in);
 
     public static void main(String[] args) {
+        System.out.println("Hello World");
+
         System.out.println("=== Gestor de tareas ===");
         System.out.println("1. Agregar tarea");
         System.out.println("2. Listar tareas");
